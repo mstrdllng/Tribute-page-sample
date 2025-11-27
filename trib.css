@@ -1,0 +1,341 @@
+<style>
+
+  /* ------------------------------
+   RESET & BASE
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: #0a0f1f;
+  color: #f5f7fa;
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* ------------------------------
+   BACKGROUND LAYERS
+--------------------------------*/
+.bg-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -3;
+}
+
+/* Midnight gradient */
+.bg-gradient {
+  background: radial-gradient(circle at top, #111827 0, #050505 70%);
+}
+
+/* Subtle texture */
+.bg-texture {
+  background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+  opacity: 0.25;
+}
+
+/* Constellations */
+.bg-constellations {
+  background-image:
+    radial-gradient(circle, rgba(221, 226, 235, 0.8) 2px, transparent 2px),
+    radial-gradient(circle, rgba(199, 162, 124, 0.4) 2px, transparent 2px),
+    radial-gradient(circle, rgba(200, 200, 220, 0.3) 2px, transparent 2px);
+  background-size: 200px 200px, 320px 320px, 420px 420px;
+  animation: floatStars 60s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes floatStars {
+  from { transform: translateY(0); }
+  to { transform: translateY(-300px); }
+}
+
+/* ------------------------------
+   STICKY HEADER
+--------------------------------*/
+.sticky-header {
+  position: sticky;
+  top: 0;
+  padding: 0.7rem 1.5rem;
+  background: rgba(10, 15, 31, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(221, 226, 235, 0.15);
+  z-index: 50;
+}
+
+.header-title {
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #dde2eb;
+}
+
+/* ------------------------------
+   HERO SECTION
+--------------------------------*/
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem 2rem;
+}
+
+.hero-inner {
+  max-width: 700px;
+  text-align: center;
+  position: relative;
+}
+
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.8rem;
+  color: #c7a27c;
+  margin-bottom: 0.5rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  max-width: 540px;
+  margin: 0 auto;
+  opacity: 0.85;
+}
+
+/* ------------------------------
+   MAIN LAYOUT
+--------------------------------*/
+#main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+/* ------------------------------
+   CARD STYLE
+--------------------------------*/
+.card {
+  margin-top: 2.5rem;
+}
+
+.card-inner {
+  background: radial-gradient(circle at top left, rgba(199, 162, 124, 0.12), transparent 60%),
+    rgba(15, 23, 42, 0.88);
+  border-radius: 18px;
+  border: 1px solid rgba(221, 226, 235, 0.15);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+  padding: 1.8rem 1.6rem;
+}
+
+/* Section label */
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #c7a27c;
+  margin-bottom: 0.7rem;
+}
+
+/* ------------------------------
+   REQUIRED IMAGE BLOCK
+--------------------------------*/
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 1px solid rgba(221, 226, 235, 0.15);
+}
+
+#img-caption {
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* ------------------------------
+   TIMELINE
+--------------------------------*/
+.timeline {
+  position: relative;
+  margin-top: 1.2rem;
+  padding: 1rem 0 0.5rem;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(#c7a27c, #dde2eb);
+  opacity: 0.7;
+}
+
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 0.9rem 1.2rem;
+}
+
+.timeline-item:nth-child(2n+1) {
+  margin-left: 50%;
+  text-align: left;
+}
+
+.timeline-item:nth-child(2n) {
+  text-align: right;
+  padding-right: 1.2rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 0.9rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #c7a27c;
+  box-shadow: 0 0 10px rgba(199, 162, 124, 0.6);
+}
+
+.timeline-item:nth-child(2n+1) .timeline-dot {
+  left: -5px;
+}
+
+.timeline-item:nth-child(2n) .timeline-dot {
+  right: -5px;
+}
+
+.timeline-year {
+  display: block;
+  font-weight: bold;
+  font-size: 0.95rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c7a27c;
+  margin-bottom: 0.3rem;
+}
+
+/* ------------------------------
+   COLUMNS
+--------------------------------*/
+.columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.column {
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: rgba(5, 5, 5, 0.68);
+  border: 1px solid rgba(221, 226, 235, 0.12);
+}
+
+/* ------------------------------
+   FUN FACTS
+--------------------------------*/
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.fact {
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: rgba(5, 5, 5, 0.68);
+  border: 1px solid rgba(221, 226, 235, 0.12);
+  font-size: 0.95rem;
+}
+
+.fact-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c7a27c;
+  margin-bottom: 0.4rem;
+}
+
+/* ------------------------------
+   GALLERY
+--------------------------------*/
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+}
+
+.gallery-item img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  border: 1px solid rgba(221, 226, 235, 0.2);
+}
+
+.gallery-item figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Tilt effect */
+.tilt {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.tilt:hover {
+  transform: perspective(800px) rotateX(6deg) rotateY(-6deg) translateY(-4px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
+}
+
+/* ------------------------------
+   LINK CARD
+--------------------------------*/
+.card-link a {
+  color: #c7a27c;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.card-link a:hover {
+  border-color: #c7a27c;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.page-footer {
+  padding: 2rem 1.5rem 3.5rem;
+  text-align: center;
+}
+
+.footer-line {
+  display: block;
+  width: 80px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c7a27c, transparent);
+  margin: 0 auto 0.8rem;
+}
+
+.footer-text {
+
+</style>

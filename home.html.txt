@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ada Lovelace Tribute</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Background Layers -->
+    <div class="bg-layer bg-gradient"></div>
+    <div class="bg-layer bg-texture"></div>
+    <div class="bg-layer bg-constellations"></div>
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+      <h1 class="header-title">Ada Lovelace</h1>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hero-kicker">Tribute</p>
+        <h1 id="title" class="hero-title">Ada Lovelace</h1>
+        <p class="hero-subtitle">
+          The Enchantress of Numbers in a world of ink, stars, and algorithms.
+        </p>
+      </div>
+    </section>
+
+    <main id="main">
+      <!-- Required Image Block -->
+      <figure id="img-div" class="card card-main fade-in">
+        <div class="card-inner">
+          <img
+            id="image"
+            src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg"
+            alt="Portrait of Ada Lovelace"
+          />
+          <figcaption id="img-caption">
+            Ada Lovelace, often regarded as the first computer programmer.
+          </figcaption>
+        </div>
+      </figure>
+
+      <!-- Required Tribute Info -->
+      <section id="tribute-info" class="card card-text fade-in delay-1">
+        <div class="card-inner">
+          <p class="section-label">Chapter I</p>
+          <h2>About Ada</h2>
+          <p>
+            Ada Lovelace (1815–1852) was an English mathematician whose vision
+            extended far beyond mechanical computation. Working with Charles
+            Babbage on his Analytical Engine, she anticipated a future where
+            machines could manipulate symbols, generate music, and explore
+            patterns.
+          </p>
+          <p>
+            Her algorithm for computing Bernoulli numbers is widely considered
+            the first published computer program. More importantly, she
+            understood that computation could be a creative act.
+          </p>
+        </div>
+      </section>
+
+      <!-- Timeline -->
+      <section class="card card-timeline fade-in delay-2">
+        <div class="card-inner">
+          <p class="section-label">Chapter II</p>
+          <h2>A brief timeline</h2>
+
+          <div class="timeline">
+            <div class="timeline-line"></div>
+
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-year">1815</span>
+              <p>Ada is born in London.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-year">1833</span>
+              <p>Meets Charles Babbage and becomes fascinated with his Analytical Engine.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-year">1843</span>
+              <p>Publishes the first algorithm intended for a machine.</p>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <span class="timeline-year">1852</span>
+              <p>Ada passes away at age 36.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Ada Matters -->
+      <section class="card card-columns fade-in delay-3">
+        <div class="card-inner">
+          <p class="section-label">Chapter III</p>
+          <h2>Why Ada matters today</h2>
+          <div class="columns">
+            <article class="column">
+              <h3>Imagination in technology</h3>
+              <p>
+                Ada saw machines as partners in creativity, not just tools.
+              </p>
+            </article>
+            <article class="column">
+              <h3>A symbol of representation</h3>
+              <p>
+                Her legacy reminds us that innovation belongs to everyone.
+              </p>
+            </article>
+            <article class="column">
+              <h3>Foundations of computing</h3>
+              <p>
+                Her ideas anticipated the software revolution.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fun Facts -->
+      <section class="card card-facts fade-in delay-4">
+        <div class="card-inner">
+          <p class="section-label">Chapter IV</p>
+          <h2>Fun facts</h2>
+          <div class="facts-grid">
+            <div class="fact">
+              <span class="fact-label">01</span>
+              <p>Her mother pushed her toward mathematics.</p>
+            </div>
+            <div class="fact">
+              <span class="fact-label">02</span>
+              <p>She called herself an “Analyst (& Metaphysician).”</p>
+            </div>
+            <div class="fact">
+              <span class="fact-label">03</span>
+              <p>A programming language was named “Ada” in her honor.</p>
+            </div>
+            <div class="fact">
+              <span class="fact-label">04</span>
+              <p>Her notes were longer than the article she translated.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="card card-gallery fade-in delay-5">
+        <div class="card-inner">
+          <p class="section-label">Chapter V</p>
+          <h2>Legacy in images</h2>
+          <div class="gallery-grid">
+            <figure class="gallery-item tilt">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Diagram_for_the_computation_of_Bernoulli_numbers.jpg"
+                alt="Ada Lovelace's algorithm diagram"
+              />
+              <figcaption>Bernoulli number algorithm.</figcaption>
+            </figure>
+
+            <figure class="gallery-item tilt">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Charles_Babbage_-_1860.jpg"
+                alt="Charles Babbage"
+              />
+              <figcaption>Charles Babbage.</figcaption>
+            </figure>
+
+            <figure class="gallery-item tilt">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/79/AnalyticalMachine_Babbage_London.jpg"
+                alt="Analytical Engine model"
+              />
+              <figcaption>Analytical Engine model.</figcaption>
+            </figure>
+
+            <figure class="gallery-item tilt">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Ada_Lovelace_signature.svg"
+                alt="Ada Lovelace signature"
+              />
+              <figcaption>Ada’s signature.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Required Tribute Link -->
+      <section class="card card-link fade-in delay-6">
+        <div class="card-inner">
+          <p>
+            Learn more at
+            <a
+              id="tribute-link"
+              href="https://en.wikipedia.org/wiki/Ada_Lovelace"
+              target="_blank"
+            >
+              Ada Lovelace's Wikipedia page
+            </a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-inner">
+        <span class="footer-line"></span>
+        <p class="footer-text">
+          A tribute in midnight and sepia — inspired by imagination and logic.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
